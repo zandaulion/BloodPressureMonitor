@@ -1,6 +1,6 @@
 [versions]
 onnxruntime = "1.32.0"
-agp = "9.5.1"
+agp = "9.5.3"
 kotlin = "2.4.21"
 ksp = "2.3.14"
 
@@ -16,7 +16,7 @@ hiltNavigationCompose = "1.4.0"
 
 room = "2.8.5"
 
-cameraX = "1.4.1"
+cameraX = "1.7.0"
 
 vico = "2.5.2"
 
