@@ -11,7 +11,11 @@ plugins {
 
 android {
     namespace = "com.zandaulion.bpdigitized"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 2
+        }
+    }
     // Allow device checks against the exact signed release that will be installed.
     testBuildType = providers.gradleProperty("ocrTestBuildType").orElse("debug").get()
 
